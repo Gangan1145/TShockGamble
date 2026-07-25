@@ -112,4 +112,4 @@
 
 ## 反馈
 
-- 优先发 issue → 共同维护的插件库：https://github.com/ICU-Club/TShockGamble.git
+- 优先发 issue → ：[https://github.com/ICU-Club/TShockGamble.git](https://github.com/Gangan1145/TShockGamble.git)
